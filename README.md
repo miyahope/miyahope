@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @miyahope
-- 👀 I’m interested in stem
-- 🌱 I’m currently learning swift/java
-- 💞️ I’m looking to collaborate on nothing rn
+- unless ur gonna give me the big bucks, dont stalk me.
 
 <!---
 miyahope/miyahope is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
